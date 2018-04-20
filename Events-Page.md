@@ -2,7 +2,8 @@
 In Android Studio:
 * ### Navigate to the directory 
     `App-Populi/app/src/main/java/com/github/app_populi/res/raw/`
-* ### Open the file `events.json`, or create a file with that name if one does not exist. 
+* ### Open the file 
+    Either open `events.json`, or create a file with that name if one does not exist. 
 * ### Format the JSON file
 
     This is the *necessary* format for JSON file that contains the data for the campaign events:

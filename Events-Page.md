@@ -1,6 +1,7 @@
 ## The Events Tab displays information about Campaign Events
 In Android Studio:
-* ### Navigate to the directory `App-Populi/app/src/main/java/com/github/app_populi/res/raw/`
+* ### Navigate to the directory 
+    `App-Populi/app/src/main/java/com/github/app_populi/res/raw/`
 * ### Open the file `events.json`, or create a file with that name if one does not exist. 
 * ### Format the JSON file
 
